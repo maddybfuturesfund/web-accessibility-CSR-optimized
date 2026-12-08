@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-12-08T00:30:23.233Z",
+  "environment": "Optimized CSR Baseline",
+  "accessibility": [
+    {
+      "state": "Initial Page Load",
+      "violationsCount": 0,
+      "violations": []
+    },
+    {
+      "state": "Accordion 1 - Live Log Injected",
+      "violationsCount": 0,
+      "violations": []
+    },
+    {
+      "state": "Form Step 1 - Error State",
+      "violationsCount": 0,
+      "violations": []
+    },
+    {
+      "state": "Form Step 2 - Mounted",
+      "violationsCount": 0,
+      "violations": []
+    },
+    {
+      "state": "Accordion 3 - Activity Stream",
+      "violationsCount": 0,
+      "violations": []
+    },
+    {
+      "state": "Table - 500 Unvirtualized Rows Loaded",
+      "violationsCount": 0,
+      "violations": []
+    },
+    {
+      "state": "Modal - Active Inspection Dialog",
+      "violationsCount": 0,
+      "violations": []
+    }
+  ],
+  "performance": [
+    {
+      "milestone": "01_Initial_Page_Load",
+      "domNodes": 4051,
+      "durationMs": 960.56,
+      "jsHeapSizeMB": 26.32,
+      "clsScore": 0,
+      "rawMovement": 0,
+      "fcpMs": 524,
+      "lcpMs": 524,
+      "longTaskMs": 164
+    },
+    {
+      "milestone": "02_Accordion_1_Feed_Injection",
+      "domNodes": 4052,
+      "durationMs": 351.08,
+      "jsHeapSizeMB": 26.32,
+      "clsScore": 0,
+      "rawMovement": 0.0507,
+      "fcpMs": 524,
+      "lcpMs": 524,
+      "longTaskMs": 447
+    },
+    {
+      "milestone": "03_Form_Validation_Error_State",
+      "domNodes": 4053,
+      "durationMs": 137.72,
+      "jsHeapSizeMB": 26.32,
+      "clsScore": 0,
+      "rawMovement": 0.0673,
+      "fcpMs": 524,
+      "lcpMs": 524,
+      "longTaskMs": 447
+    },
+    {
+      "milestone": "04_Form_Step_2_Mounted",
+      "domNodes": 4061,
+      "durationMs": 381.34,
+      "jsHeapSizeMB": 26.32,
+      "clsScore": 0.0001,
+      "rawMovement": 0.0675,
+      "fcpMs": 524,
+      "lcpMs": 524,
+      "longTaskMs": 696
+    },
+    {
+      "milestone": "05_Activity_Stream_Expanded",
+      "domNodes": 4061,
+      "durationMs": 43.68,
+      "jsHeapSizeMB": 26.32,
+      "clsScore": 0.0001,
+      "rawMovement": 0.1185,
+      "fcpMs": 524,
+      "lcpMs": 524,
+      "longTaskMs": 883
+    },
+    {
+      "milestone": "06_Table_500_Rows_Mounted",
+      "domNodes": 4061,
+      "durationMs": 122.9,
+      "jsHeapSizeMB": 26.32,
+      "clsScore": 0.0001,
+      "rawMovement": 0.1185,
+      "fcpMs": 524,
+      "lcpMs": 524,
+      "longTaskMs": 942
+    },
+    {
+      "milestone": "07_Modal_Dialog_Opened",
+      "domNodes": 4080,
+      "durationMs": 333.71,
+      "jsHeapSizeMB": 26.32,
+      "clsScore": 0.0001,
+      "rawMovement": 0.1185,
+      "fcpMs": 524,
+      "lcpMs": 524,
+      "longTaskMs": 2058
+    }
+  ]
+}
