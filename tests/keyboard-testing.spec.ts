@@ -29,8 +29,10 @@ test.describe('Keyboard Navigation & Focus Management', () => {
         await page.keyboard.press('Enter');
 
         // Focus first Inspect link and activate via Enter
+        await page.keyboard.press('Tab'); // Move to first focusable element inside the table
+        await page.keyboard.press('Tab'); // Move to first Inspect button
         const firstInspect = page.locator('a.inspect-btn').first();
-        await firstInspect.focus();
+        await expect(firstInspect).toBeFocused();
         await page.keyboard.press('Enter');
 
         const modal = page.locator('dialog.native-dialog');
@@ -58,16 +60,20 @@ test.describe('Keyboard Navigation & Focus Management', () => {
         await page.keyboard.press('Enter');
 
         // Submit empty Step 1 to trigger validation
+        while (await page.evaluate(() => document.activeElement?.tagName !== 'BUTTON')) {
+            await page.keyboard.press('Tab'); // Move focus to Next Step button
+        }
         const nextBtn = page.getByRole('button', { name: 'Next Step' });
-        await nextBtn.focus();
+        await expect(nextBtn).toBeFocused();
         await page.keyboard.press('Enter');
 
         const errorAlert = page.locator('[role="alert"]');
         await expect(errorAlert).toBeVisible();
 
         // Fill Step 1 input and advance via Enter
+        await page.keyboard.press('Shift+Tab');
         const nameInput = page.getByLabel('Item Name');
-        await nameInput.focus();
+        await expect(nameInput).toBeFocused();
         await page.keyboard.type('Keyboard Test Vial');
         await page.keyboard.press('Enter');
 
@@ -78,8 +84,9 @@ test.describe('Keyboard Navigation & Focus Management', () => {
         await categorySelect.selectOption('Pharmaceuticals');
 
         // Submit form via keyboard
+        await page.keyboard.press('Tab'); // Move to Complete Submission button
         const submitBtn = page.getByRole('button', { name: 'Complete Submission' });
-        await submitBtn.focus();
+        await expect(submitBtn).toBeFocused();
         await page.keyboard.press('Enter');
 
         // Verify item was added to catalog
