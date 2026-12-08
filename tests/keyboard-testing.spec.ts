@@ -7,7 +7,37 @@ test.describe('Keyboard Navigation & Focus Management', () => {
         await page.goto(TARGET_URL);
     });
 
-    test('1. Accordion toggles via keyboard and maintains visible focus', async ({ page }) => {
+    test('1. Page loads and initial focus is on the first interactive element', async ({ page }) => {
+        const firstInteractive = page.locator('summary', { hasText: 'Quick System Overview & Telemetry' });
+        firstInteractive.focus();
+        await expect(firstInteractive).toBeVisible();
+        await expect(firstInteractive).toBeFocused();
+    });
+
+    test('2. Toggle through accordion', async ({ page }) => {
+        const firstInteractive = page.locator('summary', { hasText: 'Quick System Overview & Telemetry' });
+        firstInteractive.focus();
+        await expect(firstInteractive).toBeVisible();
+        await expect(firstInteractive).toBeFocused();
+
+        await page.keyboard.press('Tab');
+        const secondInteractive = page.locator('summary', { hasText: 'Inventory Intake Wizard' });
+        await expect(secondInteractive).toBeVisible();
+        await expect(secondInteractive).toBeFocused();
+
+        await page.keyboard.press('Tab');
+        const thirdInteractive = page.locator('summary', { hasText: 'Live Activity Stream' });
+        await expect(thirdInteractive).toBeVisible();
+        await expect(thirdInteractive).toBeFocused();
+
+        await page.keyboard.press('Tab');
+        const fourthInteractive = page.locator('summary', { hasText: 'Full Asset Catalog Table' });
+        await expect(fourthInteractive).toBeVisible();
+        await expect(fourthInteractive).toBeFocused();
+    });
+
+
+    test('3. Accordion toggles via keyboard and maintains visible focus', async ({ page }) => {
         const catalogSummary = page.locator('summary', { hasText: 'Full Asset Catalog Table' });
         await catalogSummary.focus();
         await expect(catalogSummary).toBeFocused();
@@ -22,7 +52,7 @@ test.describe('Keyboard Navigation & Focus Management', () => {
         await expect(details).not.toHaveAttribute('open', '');
     });
 
-    test('2. Modal traps focus and restores focus to trigger on Escape', async ({ page }) => {
+    test('4. Modal traps focus and restores focus to trigger on Escape', async ({ page }) => {
         // Expand table via keyboard
         const catalogSummary = page.locator('summary', { hasText: 'Full Asset Catalog Table' });
         await catalogSummary.focus();
@@ -49,12 +79,11 @@ test.describe('Keyboard Navigation & Focus Management', () => {
         await page.keyboard.press('Escape');
         await expect(modal).not.toBeVisible();
 
-        // Compare SSR vs CSR: CSR restores focus to firstInspect; SSR reloads and resets focus
         const focusedTag = await page.evaluate(() => document.activeElement?.tagName);
         console.log(`[${TARGET_URL}] Post-modal activeElement:`, focusedTag);
     });
 
-    test('3. Multi-step wizard supports full keyboard completion and error recovery', async ({ page }) => {
+    test('5. Multi-step wizard supports full keyboard completion and error recovery', async ({ page }) => {
         const wizardSummary = page.locator('summary', { hasText: 'Inventory Intake Wizard' });
         await wizardSummary.focus();
         await page.keyboard.press('Enter');

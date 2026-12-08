@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:30:23.233Z",
+  "timestamp": "2026-12-08T13:49:43.152Z",
   "environment": "Optimized CSR Baseline",
   "accessibility": [
     {
@@ -42,79 +42,79 @@
     {
       "milestone": "01_Initial_Page_Load",
       "domNodes": 4051,
-      "durationMs": 960.56,
+      "durationMs": 1067.84,
       "jsHeapSizeMB": 26.32,
       "clsScore": 0,
       "rawMovement": 0,
-      "fcpMs": 524,
-      "lcpMs": 524,
-      "longTaskMs": 164
+      "fcpMs": 500,
+      "lcpMs": 500,
+      "longTaskMs": 226
     },
     {
       "milestone": "02_Accordion_1_Feed_Injection",
       "domNodes": 4052,
-      "durationMs": 351.08,
+      "durationMs": 335.81,
       "jsHeapSizeMB": 26.32,
       "clsScore": 0,
-      "rawMovement": 0.0507,
-      "fcpMs": 524,
-      "lcpMs": 524,
-      "longTaskMs": 447
+      "rawMovement": 0.0475,
+      "fcpMs": 500,
+      "lcpMs": 500,
+      "longTaskMs": 454
     },
     {
       "milestone": "03_Form_Validation_Error_State",
       "domNodes": 4053,
-      "durationMs": 137.72,
+      "durationMs": 146.84,
       "jsHeapSizeMB": 26.32,
       "clsScore": 0,
-      "rawMovement": 0.0673,
-      "fcpMs": 524,
-      "lcpMs": 524,
-      "longTaskMs": 447
+      "rawMovement": 0.1178,
+      "fcpMs": 500,
+      "lcpMs": 500,
+      "longTaskMs": 454
     },
     {
       "milestone": "04_Form_Step_2_Mounted",
       "domNodes": 4061,
-      "durationMs": 381.34,
+      "durationMs": 364.09,
       "jsHeapSizeMB": 26.32,
-      "clsScore": 0.0001,
-      "rawMovement": 0.0675,
-      "fcpMs": 524,
-      "lcpMs": 524,
+      "clsScore": 0.0065,
+      "rawMovement": 0.1323,
+      "fcpMs": 500,
+      "lcpMs": 500,
       "longTaskMs": 696
     },
     {
       "milestone": "05_Activity_Stream_Expanded",
       "domNodes": 4061,
-      "durationMs": 43.68,
+      "durationMs": 36.31,
       "jsHeapSizeMB": 26.32,
-      "clsScore": 0.0001,
-      "rawMovement": 0.1185,
-      "fcpMs": 524,
-      "lcpMs": 524,
-      "longTaskMs": 883
+      "clsScore": 0.0065,
+      "rawMovement": 0.1452,
+      "fcpMs": 500,
+      "lcpMs": 500,
+      "longTaskMs": 871
     },
     {
       "milestone": "06_Table_500_Rows_Mounted",
       "domNodes": 4061,
-      "durationMs": 122.9,
+      "durationMs": 125.87,
       "jsHeapSizeMB": 26.32,
-      "clsScore": 0.0001,
-      "rawMovement": 0.1185,
-      "fcpMs": 524,
-      "lcpMs": 524,
-      "longTaskMs": 942
+      "clsScore": 0.0065,
+      "rawMovement": 0.1452,
+      "fcpMs": 500,
+      "lcpMs": 500,
+      "longTaskMs": 930
     },
     {
       "milestone": "07_Modal_Dialog_Opened",
       "domNodes": 4080,
-      "durationMs": 333.71,
+      "durationMs": 304.92,
       "jsHeapSizeMB": 26.32,
-      "clsScore": 0.0001,
-      "rawMovement": 0.1185,
-      "fcpMs": 524,
-      "lcpMs": 524,
-      "longTaskMs": 2058
+      "clsScore": 0.0065,
+      "rawMovement": 0.1452,
+      "fcpMs": 500,
+      "lcpMs": 500,
+      "longTaskMs": 2022
     }
   ]
 }

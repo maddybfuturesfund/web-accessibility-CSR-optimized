@@ -27,7 +27,7 @@ export default function AccessibleCsrDashboard() {
     'System initialized in accessible CSR mode.',
   ]);
   const [openAccordions, setOpenAccordions] = useState<Set<string>>(
-    () => new Set(['telemetry'])
+    () => new Set()
   );
 
   // Multi-step wizard state
